@@ -1,12 +1,12 @@
 .env
 secrets.confter-[0-9]*_[0-9]*.cfg
 *.bak
-*.swp
 *.bkp
-*.tmp
 *.csv
-printer-[0-9]*_[0-9]*.cfg
+*.swp
 *.zip
+*.tmp
+printer-[0-9]*_[0-9]*.cfg
 *.bak
 *.bkp
 *.csv
